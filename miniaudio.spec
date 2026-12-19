@@ -1,12 +1,12 @@
-Summary:		An audio playback and capture library in a single header file
+Summary:	An audio playback and capture library in a single header file
 Name:		miniaudio
-Version:		0.11.25
+Version:		0.11.26
 Release:		1
 License:		MIT-0
-Group:		System/Libraries
+Group:		Sound
 Url:		https://miniaud.io/
 Source0:	https://github.com/mackron/miniaudio/archive/%{version}/%{name}-%{version}.tar.gz
-BuildArch:		noarch
+BuildArch:	noarch
 
 %description
 An audio playback and capture library in a single source file.  It is written
@@ -25,7 +25,7 @@ Features:
 * Data conversion.
 * Resampling, including custom resamplers.
 * Channel mapping.
-* Basic generation of waveforms and noise.
+* Basic generation of wave-forms and noise.
 * Basic effects and filters.
 
 %files
@@ -34,17 +34,17 @@ Features:
 #-----------------------------------------------------------------------------
 
 %package devel
-Summary:		An audio playback and capture library in a single header file
+Summary:	An audio playback and capture library in a single header file
 Group:		Development/C
 Provides:		miniaudio-static = %{version}-%{release}
-BuildArch:		noarch
+BuildArch:	noarch
 
 %description devel
 An audio playback and capture library in a single source file.  It is written
 in C with no dependencies except the standard library and should compile
 clean on all major compilers without the need to install any additional
 development packages.
-This package contais the header file for using %{name}.
+This package contains the header file for using %{name}.
 
 %files devel
 %license LICENSE
